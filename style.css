@@ -439,7 +439,7 @@
 
 .nina{
     text-align: center;
-    margin-top: 100px;
+  
 }
 .jer{
     margin-bottom: 20px;
@@ -481,4 +481,73 @@
     .abdu{
         flex-direction: column;
     }
+}
+
+
+.section4 {
+    background: #F5F4FF;
+    padding: 56px 20px 48px;
+}
+
+.c1 {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    align-items: center;
+    gap: 36px;
+}
+
+.c2 {
+    max-width: 560px;
+}
+
+.c2 h2 {
+    font-size: 32px;
+    line-height: 1.25;
+    color: #2b2b30;
+    margin-bottom: 18px;
+}
+
+.c3,
+.c6 {
+    font-size: 14px;
+    line-height: 1.55;
+    color: #6f6d7d;
+}
+
+.c4 {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    margin: 26px 0;
+}
+
+.c5 {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.c5 img {
+    width: 28px;
+    height: auto;
+}
+
+.c5 p {
+    font-size: 12px;
+    line-height: 1.45;
+    color: #4f4e5c;
+}
+
+.c7 img {
+    display: block;
+    width: 100%;
+    max-width: 580px;
+    height: auto;
+    margin: auto;
+}
+
+.tuzik1{
+     background: #F5F4FF;
 }
